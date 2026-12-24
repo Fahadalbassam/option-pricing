@@ -1,0 +1,14 @@
+backend/.venv/
+__pycache__/
+*.pyc
+.env
+.vscode/
+.DS_Store
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env.local
+
+# Market data, not included in the repository
+data/milestone/
+data/processed/spy_options_project_dataset.csv
